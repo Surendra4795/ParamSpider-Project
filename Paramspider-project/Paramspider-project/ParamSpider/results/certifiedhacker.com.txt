@@ -1,0 +1,16 @@
+http://www.certifiedhacker.com/vulnerable.php?COLOR=FUZZ
+http://certifiedhacker.com/reset.php?Gmail=FUZZ
+http://www.certifiedhacker.com/page?url=FUZZ
+http://www.certifiedhacker.com/index.php?page_id=FUZZ
+https://www.certifiedhacker.com/page?url=FUZZ
+http://www.certifiedhacker.com//index.php?page_id=FUZZ
+http://www.certifiedhacker.com/info.php?id=FUZZ
+http://www.certifiedhacker.com/orders.php?DRINK=FUZZ
+http://certifiedhacker.com/hack.php?id=FUZZ
+http://www.certifiedhacker.com/?id=FUZZ
+http://www.certifiedhacker.com/page.aspx?id=FUZZ
+https://certifiedhacker.com/?parameter=FUZZ
+http://certifiedhacker.com/?parameter=FUZZ
+http://certifiedhacker.com/Social%20Media/xml/config.xml?t=FUZZ
+http://certifiedhacker.com/download.php?id=FUZZ
+http://www.certifiedhacker.com/shell.php?command=FUZZ
